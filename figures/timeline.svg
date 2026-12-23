@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 372" width="900" height="372" role="img" aria-label="Eighteen hours: phases of the work on SpellCollide_" font-family="'Liberation Sans', Arial, Helvetica, 'DejaVu Sans', sans-serif">
+<title>Eighteen hours: phases of the work on SpellCollide_</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Eighteen hours: phases of the work on SpellCollide_</text>
+<text x="24.0" y="50.0" font-size="12.5" fill="#666666" text-anchor="start" font-weight="400">22 December, local time. Phases as in the account of the solver.</text>
+<line x1="250.0" y1="112.0" x2="250.0" y2="330.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="250.0" y="350.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">00:00</text>
+<line x1="315.3" y1="112.0" x2="315.3" y2="330.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="315.3" y="350.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">02:00</text>
+<line x1="380.5" y1="112.0" x2="380.5" y2="330.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="380.5" y="350.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">04:00</text>
+<line x1="445.8" y1="112.0" x2="445.8" y2="330.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="445.8" y="350.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">06:00</text>
+<line x1="511.1" y1="112.0" x2="511.1" y2="330.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="511.1" y="350.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">08:00</text>
+<line x1="576.3" y1="112.0" x2="576.3" y2="330.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="576.3" y="350.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">10:00</text>
+<line x1="641.6" y1="112.0" x2="641.6" y2="330.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="641.6" y="350.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">12:00</text>
+<line x1="706.8" y1="112.0" x2="706.8" y2="330.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="706.8" y="350.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">14:00</text>
+<line x1="772.1" y1="112.0" x2="772.1" y2="330.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="772.1" y="350.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">16:00</text>
+<line x1="837.4" y1="112.0" x2="837.4" y2="330.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="837.4" y="350.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">18:00</text>
+<text x="236.0" y="137.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Statements</text>
+<rect x="264.7" y="122.0" width="42.4" height="20" rx="4" fill="#257de0"/>
+<text x="236.0" y="171.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Registers: model, search</text>
+<rect x="288.1" y="156.0" width="221.9" height="20" rx="4" fill="#257de0"/>
+<text x="236.0" y="205.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Slots: complete enumeration</text>
+<rect x="510.0" y="190.0" width="154.5" height="20" rx="4" fill="#257de0"/>
+<text x="236.0" y="239.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Slots: annealing, short runs</text>
+<rect x="664.4" y="224.0" width="131.6" height="20" rx="4" fill="#257de0"/>
+<text x="236.0" y="273.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Neural networks</text>
+<rect x="795.5" y="258.0" width="27.7" height="20" rx="4" fill="#257de0"/>
+<text x="236.0" y="307.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Slots: annealing at length 1296</text>
+<rect x="823.2" y="292.0" width="33.7" height="20" rx="4" fill="#257de0"/>
+<line x1="510.0" y1="90.0" x2="510.0" y2="330.0" stroke="#191919" stroke-width="1.5"/>
+<text x="504.0" y="101.0" font-size="12.5" fill="#191919" text-anchor="end" font-weight="600">all registers right, 07:58</text>
+<line x1="824.9" y1="90.0" x2="824.9" y2="330.0" stroke="#191919" stroke-width="1.5"/>
+<text x="818.9" y="101.0" font-size="12.5" fill="#191919" text-anchor="end" font-weight="600">first complete order, 17:37</text>
+<line x1="848.1" y1="71.0" x2="848.1" y2="330.0" stroke="#191919" stroke-width="1.5"/>
+<text x="842.1" y="82.0" font-size="12.5" fill="#191919" text-anchor="end" font-weight="600">exact, 18:19</text>
+</svg>

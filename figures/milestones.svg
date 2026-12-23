@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 392" width="860" height="392" role="img" aria-label="Instructions that differ from the original (of 3,225)" font-family="'Liberation Sans', Arial, Helvetica, 'DejaVu Sans', sans-serif">
+<title>Instructions that differ from the original (of 3,225)</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Instructions that differ from the original (of 3,225)</text>
+<text x="24.0" y="50.0" font-size="12.5" fill="#666666" text-anchor="start" font-weight="400">Times of 22 December. After &quot;all statements right&quot; only the number and the order of temporaries were wrong.</text>
+<rect x="330.0" y="78.0" width="12" height="12" rx="3" fill="#257de0"/>
+<text x="348.0" y="88.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="400">only stack offset</text>
+<rect x="478.8" y="78.0" width="12" height="12" rx="3" fill="#f47230"/>
+<text x="496.8" y="88.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="400">register or constant</text>
+<rect x="646.8" y="78.0" width="12" height="12" rx="3" fill="#00b894"/>
+<text x="664.8" y="88.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="400">other instruction</text>
+<line x1="330.0" y1="104.0" x2="330.0" y2="352.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="330.0" y="370.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">0</text>
+<line x1="411.7" y1="104.0" x2="411.7" y2="352.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="411.7" y="370.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">50</text>
+<line x1="493.3" y1="104.0" x2="493.3" y2="352.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="493.3" y="370.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">100</text>
+<line x1="575.0" y1="104.0" x2="575.0" y2="352.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="575.0" y="370.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">150</text>
+<line x1="656.7" y1="104.0" x2="656.7" y2="352.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="656.7" y="370.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">200</text>
+<line x1="738.3" y1="104.0" x2="738.3" y2="352.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="738.3" y="370.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">250</text>
+<line x1="820.0" y1="104.0" x2="820.0" y2="352.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="820.0" y="370.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">300</text>
+<text x="24.0" y="131.0" font-size="12.5" fill="#666666" text-anchor="start" font-weight="400">00:28</text>
+<text x="316.0" y="131.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">text of 19 December</text>
+<path d="M330.0 116.0h55.2q0 0 0 0v22.0q0 0 0 0h-55.2z" fill="#257de0"/>
+<path d="M387.2 116.0h236.5q0 0 0 0v22.0q0 0 0 0h-236.5z" fill="#f47230"/>
+<path d="M625.6 116.0h56.4q4 0 4 4v14.0q0 4 -4 4h-56.4z" fill="#00b894"/>
+<text x="694.1" y="132.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">218</text>
+<text x="24.0" y="171.0" font-size="12.5" fill="#666666" text-anchor="start" font-weight="400">01:30</text>
+<text x="316.0" y="171.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">all statements right</text>
+<path d="M330.0 156.0h215.2q0 0 0 0v22.0q0 0 0 0h-215.2z" fill="#257de0"/>
+<path d="M547.2 156.0h202.2q0 0 0 0v22.0q0 0 0 0h-202.2z" fill="#f47230"/>
+<path d="M751.4 156.0h35.2q4 0 4 4v14.0q0 4 -4 4h-35.2z" fill="#00b894"/>
+<text x="798.6" y="172.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">282</text>
+<text x="24.0" y="211.0" font-size="12.5" fill="#666666" text-anchor="start" font-weight="400">07:58</text>
+<text x="316.0" y="211.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">all registers right</text>
+<path d="M330.0 196.0h293.3q4 0 4 4v14.0q0 4 -4 4h-293.3z" fill="#257de0"/>
+<text x="635.3" y="212.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">182</text>
+<text x="24.0" y="251.0" font-size="12.5" fill="#666666" text-anchor="start" font-weight="400">17:38</text>
+<text x="316.0" y="251.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">complete slot order</text>
+<path d="M330.0 236.0h38.8q0 0 0 0v22.0q0 0 0 0h-38.8z" fill="#f47230"/>
+<path d="M370.8 236.0h2.4q2.45 0 2.45 2.45v17.1q0 2.45 -2.45 2.45h-2.4z" fill="#00b894"/>
+<text x="383.7" y="252.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">28</text>
+<text x="24.0" y="291.0" font-size="12.5" fill="#666666" text-anchor="start" font-weight="400">18:19:00</text>
+<text x="316.0" y="291.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">another complete order</text>
+<path d="M330.0 276.0h18.9q4 0 4 4v14.0q0 4 -4 4h-18.9z" fill="#f47230"/>
+<text x="360.9" y="292.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">14</text>
+<text x="24.0" y="331.0" font-size="12.5" fill="#666666" text-anchor="start" font-weight="400">18:19:42</text>
+<text x="316.0" y="331.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">one line moved</text>
+<text x="338.0" y="332.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">identical</text>
+</svg>
